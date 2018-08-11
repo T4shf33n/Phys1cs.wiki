@@ -1,0 +1,13 @@
+Welcome to the Phys1cs wiki!
+*First Introduction*:
+I am a student and a learner (same right?)
+As I am learning C,every program will be written in C and will be a console project
+*Now Instruction:*
+*_For Windows:_*
+1.Download the Zip
+2.Go to the downloaded path
+3.Open a CMD or Powershell window there
+4.Type +<filename.exe+
+5.Press Enter
+6.Enjoy
+
